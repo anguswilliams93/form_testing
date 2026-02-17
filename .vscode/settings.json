@@ -1,0 +1,33 @@
+{
+  // ─── Markdown PDF Export Settings (yzane.markdown-pdf) ───────────────────
+  // These apply globally to all markdown files in this workspace.
+
+  // Branded header: company name left, document title right
+  "markdown-pdf.headerTemplate": "<div style=\"width:100%; font-family: 'Inter', 'Segoe UI', sans-serif; font-size:8px; color:#64748B; border-bottom:2px solid #06B6D4; padding:4px 20px 6px 20px; display:flex; justify-content:space-between; align-items:center;\"><span style=\"font-weight:600; color:#0F172A; font-size:9px; letter-spacing:0.05em;\">NATIVE SCHEMA</span><span style=\"color:#64748B;\"><span class='title'></span></span></div>",
+
+  // Branded footer: left = confidential, center = page, right = website
+  "markdown-pdf.footerTemplate": "<div style=\"width:100%; font-family: 'Inter', 'Segoe UI', sans-serif; font-size:7px; color:#94A3B8; border-top:1px solid #E2E8F0; padding:6px 20px 4px 20px; display:flex; justify-content:space-between; align-items:center;\"><span>CONFIDENTIAL</span><span style=\"color:#64748B;\"><span class='pageNumber'></span> / <span class='totalPages'></span></span><span>www.nativeschema.com</span></div>",
+
+  // Page settings
+  "markdown-pdf.format": "A4",
+  "markdown-pdf.orientation": "portrait",
+  "markdown-pdf.margin.top": "25mm",
+  "markdown-pdf.margin.bottom": "20mm",
+  "markdown-pdf.margin.right": "20mm",
+  "markdown-pdf.margin.left": "20mm",
+
+  // Use branded stylesheet
+  "markdown-pdf.styles": [
+    ".vscode/markdown-pdf.css"
+  ],
+
+  // Display header and footer
+  "markdown-pdf.displayHeaderFooter": true,
+
+  // Include default styles (false = only use our custom CSS)
+  "markdown-pdf.includeDefaultStyles": false,
+
+  // Output settings
+  "markdown-pdf.outputDirectory": "",
+  "markdown-pdf.outputDirectoryRelativePathFile": true
+}

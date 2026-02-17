@@ -1,0 +1,44 @@
+============================================================
+Bush2Beach HubSpot Batch Form Filler
+============================================================
+Form URL: https://7b8ck6.share-ap1.hsforms.com/2IMNKIvBRQ7qlxh6PR3smMA
+Submissions to process: 5
+============================================================
+
+[13:13:57] Submission 1/5
+  Work Type: TPD
+  Name: Liam Henderson
+  ✓ Submitted successfully
+  Waiting 2.3s before next submission...
+
+[13:14:13] Submission 2/5
+  Work Type: WCC
+  Name: Emily Nguyen
+  ✓ Submitted successfully
+  Waiting 2.2s before next submission...
+
+[13:14:28] Submission 3/5
+  Work Type: MVA
+  Name: James O'Brien
+  ✓ Submitted successfully
+  Waiting 2.7s before next submission...
+
+[13:14:44] Submission 4/5
+  Work Type: WCC/OCC
+  Name: Sophie Patel
+  ✓ Submitted successfully
+  Waiting 2.0s before next submission...
+
+[13:14:59] Submission 5/5
+  Work Type: PIPA
+  Name: Marcus Webb
+  ✓ Submitted successfully
+
+============================================================
+BATCH RESULTS
+============================================================
+Total Submissions: 5
+✓ Successful: 5
+✗ Failed: 0
+Success Rate: 100.0%
+============================================================

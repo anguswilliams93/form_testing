@@ -1,0 +1,244 @@
+Note: The tool simplified the command to `uv run python discover_fields.py`, and this is the output of running that command instead:
+PS C:\dev\Workflow> uv run python discover_fields.py
+
+▶ Discovering fields for: TPD
+  Selected: TPD
+  Found 48 fields
+
+▶ Discovering fields for: WCC
+  Selected: WCC
+  Found 45 fields
+
+▶ Discovering fields for: WCC/OCC
+  Selected: WCC/OCC
+  Found 45 fields
+
+▶ Discovering fields for: MVA
+  Selected: MVA
+  Found 45 fields
+
+▶ Discovering fields for: PIPA
+  Selected: PIPA
+  Found 45 fields
+
+================================================================================
+COMMON FIELDS (present in ALL 5 work types)
+================================================================================
+  0-1/address                                        type=text
+  0-1/city                                           type=text
+  0-1/current_symptoms                               type=textarea
+  0-1/current_workcover_or_ip_payments               type=checkbox (3 options)
+  0-1/date_of_birth                                  type=text
+  0-1/details_of_treatment                           type=textarea
+  0-1/doctor_list                                    type=textarea
+  0-1/email                                          type=email
+  0-1/employer_at_time_of_injury                     type=text
+  0-1/emplyment_duration                             type=text
+  0-1/firstname                                      type=text
+  0-1/has_client_been_known_by_another_name          type=text
+  0-1/have_you_had_similar_injuries_before           type=textarea
+  0-1/jobtitle                                       type=text
+  0-1/lastname                                       type=text
+  0-1/mobilephone                                    type=hidden
+  0-1/phone                                          type=hidden
+  0-1/state                                          type=text
+  0-1/surgery_required                               type=checkbox (2 options)
+  0-1/work_schedule                                  type=checkbox (4 options)
+  0-1/work_type                                      type=hidden
+  0-1/zip                                            type=text
+
+================================================================================
+DISTINCT FIELDS ONLY IN: TPD  (26 fields)
+================================================================================
+  0-1/centrelink_number_2                            type=text
+  0-1/conditions_preventing_work_2                   type=textarea
+  0-1/current_income_source                          type=checkbox (4 options)
+  0-1/currently_working                              type=checkbox (2 options)
+  0-1/describe_return_to_work_attempts               type=textarea
+  0-1/dlaw                                           type=hidden
+  0-1/enquiry_details                                type=textarea
+  0-1/general_practioner_information                 type=textarea
+  0-1/general_practioners                            type=checkbox (2 options)
+  0-1/have_you_attempted_to_return_to_work_          type=checkbox (2 options)
+  0-1/injury_date                                    type=hidden
+  0-1/medical_conditions                             type=textarea
+  0-1/medical_support_for_absence_and_continuity_of_treatment type=textarea
+  0-1/medicare_no_2                                  type=text
+  0-1/occupation___employment_at_time_of_incident    type=text
+  0-1/occupation_duration                            type=text
+  0-1/previous_solicitor_                            type=checkbox (2 options)
+  0-1/previous_solicitor_company_name                type=text
+  0-1/previous_solicitor_contact_details             type=text
+  0-1/previous_solicitor_name                        type=text
+  0-1/superannuation_fund_name                       type=text
+  0-1/superfund_current_statement_balance            type=hidden
+  0-1/superfund_membership_no_                       type=hidden
+  0-1/superfunds_date_last_worked                    type=hidden
+  0-1/tfn_updated                                    type=text
+  0-1/tpd_doctor_support_                            type=checkbox (2 options)
+
+================================================================================
+DISTINCT FIELDS ONLY IN: WCC  (23 fields)
+================================================================================
+  0-1/any_other_party_involved                       type=textarea
+  0-1/date_and_time_of_accident                      type=text
+  0-1/describe_injuries                              type=textarea
+  0-1/did_ambulance_or_fire_attend                   type=checkbox (4 options)
+  0-1/did_police_attend                              type=checkbox (3 options)
+  0-1/did_wphs_attend                                type=checkbox (2 options)
+  0-1/did_you_take_time_off_work_for_your_injuryillness type=textarea
+  0-1/earnings_per_year                              type=hidden
+  0-1/how_could_the_accident_been_avoided            type=textarea
+  0-1/how_did_injury_occur                           type=textarea
+  0-1/is_surgery_being_paid_for                      type=checkbox (2 options)
+  0-1/is_the_enquirer_the__                          type=checkbox (2 options)
+  0-1/location_where_injured                         type=textarea
+  0-1/minor_city                                     type=text
+  0-1/minor_date_of_birth                            type=hidden
+  0-1/minor_first_name                               type=text
+  0-1/minor_postal_code                              type=hidden
+  0-1/minor_state_region                             type=text
+  0-1/minor_street_address                           type=text
+  0-1/minor_surname                                  type=text
+  0-1/minor_title                                    type=text
+  0-1/was_there_another_vehicle_involved             type=text
+  0-1/witness_details                                type=textarea
+
+================================================================================
+DISTINCT FIELDS ONLY IN: WCC/OCC  (23 fields)
+================================================================================
+  0-1/any_other_party_involved                       type=textarea
+  0-1/date_and_time_of_accident                      type=text
+  0-1/describe_injuries                              type=textarea
+  0-1/did_ambulance_or_fire_attend                   type=checkbox (4 options)
+  0-1/did_police_attend                              type=checkbox (3 options)
+  0-1/did_wphs_attend                                type=checkbox (2 options)
+  0-1/did_you_take_time_off_work_for_your_injuryillness type=textarea
+  0-1/earnings_per_year                              type=hidden
+  0-1/how_could_the_accident_been_avoided            type=textarea
+  0-1/how_did_injury_occur                           type=textarea
+  0-1/is_surgery_being_paid_for                      type=checkbox (2 options)
+  0-1/is_the_enquirer_the__                          type=checkbox (2 options)
+  0-1/location_where_injured                         type=textarea
+  0-1/minor_city                                     type=text
+  0-1/minor_date_of_birth                            type=hidden
+  0-1/minor_first_name                               type=text
+  0-1/minor_postal_code                              type=hidden
+  0-1/minor_state_region                             type=text
+  0-1/minor_street_address                           type=text
+  0-1/minor_surname                                  type=text
+  0-1/minor_title                                    type=text
+  0-1/was_there_another_vehicle_involved             type=text
+  0-1/witness_details                                type=textarea
+
+================================================================================
+DISTINCT FIELDS ONLY IN: MVA  (23 fields)
+================================================================================
+  0-1/any_other_party_involved                       type=textarea
+  0-1/date_and_time_of_accident                      type=text
+  0-1/describe_injuries                              type=textarea
+  0-1/did_ambulance_or_fire_attend                   type=checkbox (4 options)
+  0-1/did_police_attend                              type=checkbox (3 options)
+  0-1/did_wphs_attend                                type=checkbox (2 options)
+  0-1/did_you_take_time_off_work_for_your_injuryillness type=textarea
+  0-1/earnings_per_year                              type=hidden
+  0-1/how_could_the_accident_been_avoided            type=textarea
+  0-1/how_did_injury_occur                           type=textarea
+  0-1/is_surgery_being_paid_for                      type=checkbox (2 options)
+  0-1/is_the_enquirer_the__                          type=checkbox (2 options)
+  0-1/location_where_injured                         type=textarea
+  0-1/minor_city                                     type=text
+  0-1/minor_date_of_birth                            type=hidden
+  0-1/minor_first_name                               type=text
+  0-1/minor_postal_code                              type=hidden
+  0-1/minor_state_region                             type=text
+  0-1/minor_street_address                           type=text
+  0-1/minor_surname                                  type=text
+  0-1/minor_title                                    type=text
+  0-1/was_there_another_vehicle_involved             type=text
+  0-1/witness_details                                type=textarea
+
+================================================================================
+DISTINCT FIELDS ONLY IN: PIPA  (23 fields)
+================================================================================
+  0-1/any_other_party_involved                       type=textarea
+  0-1/date_and_time_of_accident                      type=text
+  0-1/describe_injuries                              type=textarea
+  0-1/did_ambulance_or_fire_attend                   type=checkbox (4 options)
+  0-1/did_police_attend                              type=checkbox (3 options)
+  0-1/did_wphs_attend                                type=checkbox (2 options)
+  0-1/did_you_take_time_off_work_for_your_injuryillness type=textarea
+  0-1/earnings_per_year                              type=hidden
+  0-1/how_could_the_accident_been_avoided            type=textarea
+  0-1/how_did_injury_occur                           type=textarea
+  0-1/is_surgery_being_paid_for                      type=checkbox (2 options)
+  0-1/is_the_enquirer_the__                          type=checkbox (2 options)
+  0-1/location_where_injured                         type=textarea
+  0-1/minor_city                                     type=text
+  0-1/minor_date_of_birth                            type=hidden
+  0-1/minor_first_name                               type=text
+  0-1/minor_postal_code                              type=hidden
+  0-1/minor_state_region                             type=text
+  0-1/minor_street_address                           type=text
+  0-1/minor_surname                                  type=text
+  0-1/minor_title                                    type=text
+  0-1/was_there_another_vehicle_involved             type=text
+  0-1/witness_details                                type=textarea
+
+================================================================================
+FIELD PRESENCE MATRIX
+================================================================================
+Field                                              | TPD      | WCC      | WCC/O
+CC  | MVA      | PIPA                                                           --------------------------------------------------------------------------------
+-------------------------                                                       0-1/any_other_party_involved                       |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/centrelink_number_2                            |    ✓     |          |
+    |          |          |                                                     0-1/conditions_preventing_work_2                   |    ✓     |          |
+    |          |          |                                                     0-1/current_income_source                          |    ✓     |          |
+    |          |          |                                                     0-1/currently_working                              |    ✓     |          |
+    |          |          |                                                     0-1/date_and_time_of_accident                      |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/describe_injuries                              |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/describe_return_to_work_attempts               |    ✓     |          |
+    |          |          |                                                     0-1/did_ambulance_or_fire_attend                   |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/did_police_attend                              |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/did_wphs_attend                                |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/did_you_take_time_off_work_for_your_injuryillness |          |    ✓     |
+ ✓     |    ✓     |    ✓     |                                                  0-1/dlaw                                           |    ✓     |          |
+    |          |          |                                                     0-1/earnings_per_year                              |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/enquiry_details                                |    ✓     |          |
+    |          |          |                                                     0-1/general_practioner_information                 |    ✓     |          |
+    |          |          |                                                     0-1/general_practioners                            |    ✓     |          |
+    |          |          |                                                     0-1/have_you_attempted_to_return_to_work_          |    ✓     |          |
+    |          |          |                                                     0-1/how_could_the_accident_been_avoided            |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/how_did_injury_occur                           |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/injury_date                                    |    ✓     |          |
+    |          |          |                                                     0-1/is_surgery_being_paid_for                      |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/is_the_enquirer_the__                          |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/location_where_injured                         |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/medical_conditions                             |    ✓     |          |
+    |          |          |                                                     0-1/medical_support_for_absence_and_continuity_of_treatment |    ✓     |
+  |          |          |          |                                            0-1/medicare_no_2                                  |    ✓     |          |
+    |          |          |                                                     0-1/minor_city                                     |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_date_of_birth                            |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_first_name                               |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_postal_code                              |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_state_region                             |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_street_address                           |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_surname                                  |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/minor_title                                    |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/occupation___employment_at_time_of_incident    |    ✓     |          |
+    |          |          |                                                     0-1/occupation_duration                            |    ✓     |          |
+    |          |          |                                                     0-1/previous_solicitor_                            |    ✓     |          |
+    |          |          |                                                     0-1/previous_solicitor_company_name                |    ✓     |          |
+    |          |          |                                                     0-1/previous_solicitor_contact_details             |    ✓     |          |
+    |          |          |                                                     0-1/previous_solicitor_name                        |    ✓     |          |
+    |          |          |                                                     0-1/superannuation_fund_name                       |    ✓     |          |
+    |          |          |                                                     0-1/superfund_current_statement_balance            |    ✓     |          |
+    |          |          |                                                     0-1/superfund_membership_no_                       |    ✓     |          |
+    |          |          |                                                     0-1/superfunds_date_last_worked                    |    ✓     |          |
+    |          |          |                                                     0-1/tfn_updated                                    |    ✓     |          |
+    |          |          |                                                     0-1/tpd_doctor_support_                            |    ✓     |          |
+    |          |          |                                                     0-1/was_there_another_vehicle_involved             |          |    ✓     |    ✓
+    |    ✓     |    ✓     |                                                     0-1/witness_details                                |          |    ✓     |    ✓
+    |    ✓     |    ✓     |
+================================================================================
+Done

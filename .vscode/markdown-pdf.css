@@ -1,0 +1,178 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   Native Schema – Markdown PDF Branding Stylesheet
+   Used by yzane.markdown-pdf extension
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* ── Fonts ─────────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --ns-primary:    #0F172A;   /* Dark navy */
+  --ns-secondary:  #1E293B;   /* Slate 800 */
+  --ns-accent:     #06B6D4;   /* Cyan/teal */
+  --ns-accent-alt: #3B82F6;   /* Blue */
+  --ns-text:       #334155;   /* Slate 700 */
+  --ns-text-light: #64748B;   /* Slate 500 */
+  --ns-border:     #E2E8F0;   /* Slate 200 */
+  --ns-bg-light:   #F8FAFC;   /* Slate 50 */
+  --ns-success:    #10B981;   /* Emerald */
+  --ns-danger:     #EF4444;   /* Red */
+}
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ns-text);
+  line-height: 1.7;
+  font-size: 14px;
+  max-width: 100%;
+}
+
+/* ── Headings ──────────────────────────────────────────────────────────────── */
+h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ns-primary);
+  border-bottom: 3px solid var(--ns-accent);
+  padding-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ns-primary);
+  border-bottom: 1px solid var(--ns-border);
+  padding-bottom: 6px;
+  margin-top: 32px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ns-secondary);
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+/* ── Metadata block (bold key-value pairs at top) ─────────────────────────── */
+h1 + p strong {
+  color: var(--ns-primary);
+}
+
+/* ── Horizontal rule ──────────────────────────────────────────────────────── */
+hr {
+  border: none;
+  border-top: 2px solid var(--ns-accent);
+  margin: 24px 0;
+  opacity: 0.4;
+}
+
+/* ── Tables ────────────────────────────────────────────────────────────────── */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 16px 0;
+  font-size: 13px;
+}
+
+thead {
+  background-color: var(--ns-primary);
+  color: #FFFFFF;
+}
+
+thead th {
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--ns-secondary);
+}
+
+tbody td {
+  padding: 8px 14px;
+  border: 1px solid var(--ns-border);
+  color: var(--ns-text);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--ns-bg-light);
+}
+
+tbody tr:hover {
+  background-color: #EFF6FF;
+}
+
+/* ── Code blocks ───────────────────────────────────────────────────────────── */
+pre {
+  background-color: var(--ns-primary);
+  color: #E2E8F0;
+  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-x: auto;
+  border-left: 4px solid var(--ns-accent);
+}
+
+code {
+  font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+  font-size: 12px;
+}
+
+p code, li code {
+  background-color: var(--ns-bg-light);
+  color: var(--ns-accent);
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid var(--ns-border);
+  font-size: 12px;
+}
+
+/* ── Lists ─────────────────────────────────────────────────────────────────── */
+ul, ol {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+/* ── Links ─────────────────────────────────────────────────────────────────── */
+a {
+  color: var(--ns-accent-alt);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ── Images ────────────────────────────────────────────────────────────────── */
+img {
+  max-width: 100%;
+  border: 1px solid var(--ns-border);
+  border-radius: 6px;
+  margin: 12px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Blockquotes (for callouts) ────────────────────────────────────────────── */
+blockquote {
+  border-left: 4px solid var(--ns-accent);
+  background-color: var(--ns-bg-light);
+  padding: 12px 20px;
+  margin: 16px 0;
+  color: var(--ns-text-light);
+  border-radius: 0 6px 6px 0;
+}
+
+/* ── Success/Fail markers ──────────────────────────────────────────────────── */
+/* Style checkmark and cross symbols in table cells */
+
+/* ── Page break helper ─────────────────────────────────────────────────────── */
+.page-break {
+  page-break-after: always;
+}
