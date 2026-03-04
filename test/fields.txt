@@ -1,6 +1,9 @@
 Note: The tool simplified the command to `uv run python discover_fields.py`, and this is the output of running that command instead:
 PS C:\dev\Workflow> uv run python discover_fields.py
 
+
+
+
 ▶ Discovering fields for: TPD
   Selected: TPD
   Found 48 fields

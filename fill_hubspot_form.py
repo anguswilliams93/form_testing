@@ -19,10 +19,10 @@ FORM_URL = "https://7b8ck6.share-ap1.hsforms.com/2IMNKIvBRQ7qlxh6PR3smMA"
 # Include all possible fields; the script will skip any that don't appear for the selected work_type.
 TEST_DATA = {
     # --- Core fields (always visible) ---
-    "firstname": "AngusTest",
+    "firstname": "UAT_MVA",
     "lastname": "User",
     "has_client_been_known_by_another_name": "No",
-    "email": "angustest@zerobi.au",
+    "email": "mva_uat@zerobi.au",
     "phone": "0412345678",
     "mobilephone": "0412345678",
     "address": "123 Test Street",
@@ -30,7 +30,7 @@ TEST_DATA = {
     "state": "VIC",
     "zip": "3000",
     "date_of_birth": "01-01-1990",
-    "work_type": "TPD",  # Options: TPD, WCC, WCC/OCC, MVA, PIPA
+    "work_type": "MVA",  # Options: TPD, WCC, WCC/OCC, MVA, PIPA
 
     # --- TPD-only text fields ---
     "centrelink_number_2": "123456789A",
